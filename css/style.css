@@ -85,7 +85,7 @@ body {
   margin-bottom: 50px;
 }
 .hero_middle_content {
-  width: 600px;
+  width: max-content;
   margin: 20px auto;
   text-align: center;
   position: relative;

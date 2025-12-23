@@ -54,7 +54,7 @@
   }
 
   .hero_middle_content {
-    width: 100%;
+    width: max-content;
   }
 
   .explore_button {

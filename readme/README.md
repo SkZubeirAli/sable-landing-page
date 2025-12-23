@@ -132,3 +132,7 @@ All brand assets belong to their respective owners.
 Zubeir Ali
 Frontend Developer
 2+ years experience
+
+
+Sable Card Figma Design
+https://www.figma.com/design/E5TzXBHCGxI2fCoPi5T3zs/sablecard.com?node-id=1-3&t=vMtZZr4NePfUuigF-0
